@@ -1,0 +1,91 @@
+/* Page layout styling */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f8;
+  color: #222;
+  padding: 24px;
+}
+
+h2 {
+  color: #1b4f72;
+  margin-bottom: 16px;
+}
+
+/* Form container styling */
+form {
+  background-color: #ffffff;
+  padding: 18px 20px;
+  border: 1px solid #d5dbdb;
+  border-radius: 6px;
+  max-width: 400px;
+  margin-bottom: 16px;
+}
+
+label {
+  display: inline-block;
+  width: 110px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+input[type="text"] {
+  padding: 7px 10px;
+  border: 1px solid #bbb;
+  border-radius: 4px;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+/* Button styling and hover effect */
+button {
+  padding: 8px 14px;
+  background-color: #2471a3;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-right: 8px;
+  margin-top: 6px;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #154360;
+}
+
+#result {
+  font-size: 17px;
+  font-weight: bold;
+  margin-top: 12px;
+}
+
+#checkedTime {
+  font-size: 14px;
+  margin-top: 4px;
+  margin-bottom: 14px;
+}
+
+/* Grade reference table styling */
+table {
+  border-collapse: collapse;
+  margin-top: 12px;
+  min-width: 240px;
+  background-color: #ffffff;
+}
+
+th,
+td {
+  border: 1px solid #ccc;
+  padding: 8px 14px;
+  text-align: center;
+}
+
+th {
+  background-color: #1b4f72;
+  color: #ffffff;
+}
+
+tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
