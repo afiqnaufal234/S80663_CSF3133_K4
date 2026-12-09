@@ -1,0 +1,277 @@
+
+/* General page design */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Fixed side navigation */
+.sidenav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 180px;
+    height: 100%;
+    background-color: #172554;
+    padding-top: 20px;
+    overflow-y: auto;
+}
+
+.sidenav h2 {
+    color: white;
+    text-align: center;
+}
+
+.sidenav a {
+    display: block;
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+}
+
+/* Navigation hover effect */
+.sidenav a:hover {
+    background-color: #2563eb;
+}
+
+/* Prevent navigation from covering content */
+.main {
+    margin-left: 180px;
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #172554;
+}
+
+/* Banner image */
+.banner {
+    position: relative;
+}
+
+.banner img {
+    display: block;
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+/* Transparent image text */
+.banner-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    width: 80%;
+}
+
+.banner-text h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+/* About section */
+#about {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Coach profile card */
+.profile-card {
+    max-width: 320px;
+    margin: auto;
+    background-color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Round profile image */
+.profile-card img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* Coach job title */
+.title {
+    color: gray;
+    font-size: 18px;
+}
+
+/* Social media links */
+.social {
+    margin: 20px 0;
+}
+
+.social a {
+    color: #2563eb;
+    text-decoration: none;
+    margin: 5px;
+}
+
+.social a:hover {
+    text-decoration: underline;
+}
+
+/* Button design */
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #172554;
+}
+
+/* Progress bar container */
+.progress-container {
+    background-color: #ddd;
+    height: 25px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Progress bar */
+.progress-bar {
+    background-color: #22c55e;
+    width: 0%;
+    height: 100%;
+    transition: width 0.3s;
+}
+
+/* Percentage text */
+#percentage {
+    font-weight: bold;
+    color: #172554;
+}
+
+/* Form completion message */
+#message {
+    color: green;
+    font-weight: bold;
+}
+
+/* Background image for registration form */
+.form-image {
+    background-image: url("gym.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 40px;
+    display: flex;
+    justify-content: flex-end;
+    border-radius: 10px;
+}
+
+/* Registration form */
+form {
+    background-color: rgba(255, 255, 255, 0.95);
+    padding: 25px;
+    width: 350px;
+    border-radius: 10px;
+}
+
+/* Form labels */
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* Form input fields */
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* Footer */
+footer {
+    background-color: #172554;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+/* Responsive design for screens below 768px */
+@media screen and (max-width: 767px) {
+
+    .sidenav {
+        width: 110px;
+    }
+
+    .sidenav h2 {
+        font-size: 15px;
+    }
+
+    .sidenav a {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    .main {
+        margin-left: 110px;
+        padding: 10px;
+    }
+
+    .banner-text h1 {
+        font-size: 20px;
+    }
+
+    .banner img {
+        height: 250px;
+    }
+
+    .form-image {
+        padding: 10px;
+        justify-content: center;
+    }
+
+    form {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .profile-card {
+        width: 100%;
+    }
+
+    .profile-card img {
+        width: 100px;
+        height: 100px;
+    }
+
+    input, select {
+        padding: 8px;
+    }
+}
