@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoKampus Volunteer Day</title>
+    <link rel="stylesheet" href="lab7_ExerA.css">
+
+</head>
+<body>
+
+    <!--
+    Error 1 (Line 8): Change static to relative.
+    Error 2 (Line 12): Change rgb to rgba.
+    Error 3 (Line 39): Change "slides" to "slide".
+    Error 4 (Line 45): Use slides[slideIndex - 1].
+    Error 5 (Line 46): Remove () from showSlides.
+    Error 6 (Line 51): Change "Join" to "join".
+    Error 7 (Line 52): Change <= to <.
+    Error 8 (Line 54): Add "%" to progress.
+    Error 9 (Line 58): Add "." before collapsible.
+    Error 10 (Line 61): Change = to ===.
+    -->
+
+    <!-- Fixed side navigation -->
+    <nav class="sidenav">
+        <h2>EcoKampus</h2>
+        <a href="#home">Home</a>
+        <a href="#activities">Activities</a>
+        <a href="#registration">Registration</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+
+    <!-- Main content -->
+    <main class="main">
+
+        <!-- Banner section -->
+        <section id="home">
+            <div class="banner">
+                <img src="banner.jpeg"
+                     alt="Students cleaning the beach">
+                <h1 class="banner-text">
+                    EcoKampus Volunteer Day
+                </h1>
+            </div>
+        </section>
+
+        <!-- Automatic slideshow section -->
+        <section id="activities">
+            <h2>Our Activities</h2>
+
+            <div class="slide">
+                <img src="photo1.jpg" alt="Beach clean-up">
+            </div>
+
+            <div class="slide">
+                <img src="photo2.jpg" alt="Tree planting">
+            </div>
+
+            <div class="slide">
+                <img src="photo3.jpg" alt="Recycling booth">
+            </div>
+        </section>
+
+        <!-- Registration progress section -->
+        <section id="registration">
+            <h2>Volunteer Registration Progress</h2>
+
+            <div class="progress-container">
+                <div class="progress-bar" id="bar"></div>
+            </div>
+
+            <p id="percentage">0%</p>
+
+            <button id="join">Join as Volunteer</button>
+            <button id="reset">Reset</button>
+
+            <p id="message"></p>
+        </section>
+
+        <!-- FAQ section with three questions -->
+        <section id="faq">
+            <h2>Frequently Asked Questions</h2>
+
+            <button class="collapsible">
+                Who can join?
+            </button>
+
+            <div class="content">
+                <p>All University Malaysia Terengganu (UMT) students are welcome to join this volunteer event.</p>
+            </div>
+
+            <button class="collapsible">
+                What activities are available?
+            </button>
+
+            <div class="content">
+                <p>Beach clean-up, tree planting and recycling.</p>
+            </div>
+
+            <button class="collapsible">
+                Is there a registration fee?
+            </button>
+
+            <div class="content">
+                <p>No, for volunteer registration is free.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- External JavaScript -->
+    <script src="lab7_ExerA.js"></script>
+
+</body>
+</html>
