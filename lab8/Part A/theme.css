@@ -1,0 +1,424 @@
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@400;500;600&display=swap');
+
+/* 1. Theme Customization */
+:root {
+    --brand: #0E7490;
+    --brand-dark: #0B3C49;
+    --brand-sand: #FDF6E7;
+    --brand-accent: #F2B544;
+
+    --bs-primary: #0E7490;
+    --bs-primary-rgb: 14, 116, 144;
+    --bs-body-color: #22333B;
+    --bs-body-font-family: 'Poppins', sans-serif;
+    --bs-link-color: #0E7490;
+}
+
+/* 2. General Styling */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    margin: 0;
+    font-family: var(--bs-body-font-family);
+    color: var(--bs-body-color);
+    background-color: white;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+}
+
+p {
+    line-height: 1.6;
+}
+
+.section-padding {
+    padding: 70px 0;
+}
+
+/* 3. Section Heading */
+.section-title {
+    color: var(--brand-dark);
+    position: relative;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}
+
+.section-title::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 60px;
+    height: 3px;
+    background-color: var(--brand-accent);
+}
+
+.section-title.text-center::after {
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* 4. Navigation Bar */
+.navbar {
+    background-color: var(--brand);
+    padding: 12px 0;
+}
+
+.navbar-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: white;
+}
+
+.brand-logo {
+    display: inline-block;
+    font-size: 1.5rem;
+    margin-right: 5px;
+}
+
+.navbar .nav-link {
+    color: rgba(255, 255, 255, 0.85);
+    margin: 0 5px;
+    transition: color 0.3s;
+}
+
+.navbar .nav-link:hover {
+    color: var(--brand-accent);
+}
+
+.navbar .nav-link.active {
+    color: var(--brand-accent);
+    border-bottom: 2px solid var(--brand-accent);
+}
+
+/* 5. Branded Button */
+.btn-brand {
+    --bs-btn-color: #22333B;
+    --bs-btn-bg: #F2B544;
+    --bs-btn-border-color: #F2B544;
+
+    --bs-btn-hover-color: #22333B;
+    --bs-btn-hover-bg: #DDA12E;
+    --bs-btn-hover-border-color: #DDA12E;
+
+    --bs-btn-active-color: #22333B;
+    --bs-btn-active-bg: #CF9526;
+    --bs-btn-active-border-color: #CF9526;
+
+    --bs-btn-focus-shadow-rgb: 242, 181, 68;
+
+    font-weight: 500;
+    border-radius: 6px;
+    padding: 10px 20px;
+    transition: 0.3s;
+}
+
+.btn-brand:hover {
+    transform: translateY(-2px);
+}
+
+/* 6. Hero Carousel */
+.hero-slide {
+    min-height: 520px;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    position: relative;
+}
+
+.slide-one {
+    background-image: linear-gradient(
+        120deg,
+        #0E7490,
+        #0B3C49
+    );
+}
+
+.slide-two {
+    background-image: linear-gradient(
+        120deg,
+        #287F8E,
+        #164E63
+    );
+}
+
+.slide-three {
+    background-image: linear-gradient(
+        120deg,
+        #A66C24,
+        #0B3C49
+    );
+}
+
+.hero-content {
+    min-height: 520px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 15%;
+}
+
+.hero-content h1,
+.hero-content h2 {
+    color: white;
+    text-shadow: 2px 3px 6px rgba(0, 0, 0, 0.4);
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+/* 7. About Section */
+.resort-image {
+    width: 100%;
+    height: auto;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* 8. Rooms Section */
+.rooms-section {
+    background-color: var(--brand-sand);
+}
+
+.card {
+    border: 1px solid #DDDDDD;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card-title {
+    color: var(--brand-dark);
+}
+
+.card-text {
+    font-size: 0.9rem;
+}
+
+.room-picture {
+    height: 220px;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Garden Room Picture */
+.garden-picture {
+    background-image: linear-gradient(
+        135deg,
+        #9DD6DF,
+        #0E7490
+    );
+}
+
+/* Sea View Deluxe Picture */
+.sea-picture {
+    background-image: linear-gradient(
+        135deg,
+        #F2B544,
+        #0E7490
+    );
+}
+
+/* Family Chalet Picture */
+.family-picture {
+    background-image: linear-gradient(
+        135deg,
+        #B9E1E8,
+        #0B3C49
+    );
+}
+
+.featured-card {
+    border: 2px solid var(--brand);
+}
+
+.popular-badge {
+    background-color: var(--brand-accent);
+    color: #22333B;
+}
+
+.card-footer {
+    background-color: #F8F9FA;
+    padding: 12px;
+}
+
+.card-footer strong {
+    color: var(--brand-dark);
+}
+
+.card-footer .btn-brand {
+    padding: 6px 14px;
+    font-size: 0.85rem;
+}
+
+/* 9. FAQ Accordion */
+.accordion-button {
+    color: var(--brand-dark);
+    font-weight: 500;
+}
+
+.accordion-button:not(.collapsed) {
+    color: var(--brand-dark);
+    background-color: #E3F2F5;
+}
+
+.accordion-button:focus {
+    box-shadow: 0 0 0 0.2rem rgba(14, 116, 144, 0.2);
+}
+
+/* 10. Booking Form */
+.form-label {
+    font-weight: 500;
+}
+
+.form-control,
+.form-select {
+    border-radius: 5px;
+    padding: 10px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--brand);
+    box-shadow: 0 0 0 0.2rem rgba(14, 116, 144, 0.2);
+}
+
+.form-check-input:checked {
+    background-color: var(--brand);
+    border-color: var(--brand);
+}
+
+.input-group-text {
+    background-color: var(--brand-sand);
+}
+
+textarea {
+    resize: vertical;
+}
+
+/* 11. Offer Modal */
+.modal-header {
+    background-color: var(--brand);
+    color: white;
+}
+
+.modal-header .btn-close {
+    filter: invert(1);
+}
+
+.modal-body h3 {
+    color: var(--brand-dark);
+}
+
+/* 12. Footer */
+.footer {
+    background-color: var(--brand-dark);
+    color: white;
+    padding: 45px 0 20px;
+}
+
+.footer h5 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.footer p,
+.footer li {
+    font-size: 0.9rem;
+    line-height: 1.8;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    color: var(--brand-accent);
+    text-decoration: underline;
+}
+
+.footer hr {
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+/* 13. Tablet and Mobile Responsive Design */
+@media (max-width: 991.98px) {
+
+    .navbar .nav-link {
+        margin: 5px 0;
+    }
+
+    .navbar .nav-link.active {
+        border-bottom: none;
+    }
+
+    .navbar .btn-brand {
+        margin-top: 10px;
+    }
+}
+
+@media (max-width: 767.98px) {
+
+    .section-padding {
+        padding: 45px 0;
+    }
+
+    .hero-slide,
+    .hero-content {
+        min-height: 420px;
+    }
+
+    .hero-content h1,
+    .hero-content h2 {
+        font-size: 2.2rem;
+    }
+
+    .hero-content p {
+        font-size: 0.95rem;
+    }
+
+    .hero-content {
+        padding: 40px 15%;
+    }
+
+    .room-picture {
+        height: 200px;
+    }
+
+    .footer {
+        text-align: center;
+    }
+}
+
+/* Small Mobile Screens */
+@media (max-width: 375px) {
+
+    .hero-content h1,
+    .hero-content h2 {
+        font-size: 1.8rem;
+    }
+
+    .navbar-brand {
+        font-size: 1.1rem;
+    }
+}
